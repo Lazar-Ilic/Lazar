@@ -1,0 +1,18 @@
+My team is working on our Cambridge 2026 November postmortem. So I will not discuss anything that might generalise to further competitions in the interest of maximising my own earnings.
+
+-
+
+Cambridge Battlecode 2026 was probably one of the more pinnacular experiences of my life.
+
+I demonstrated a bit of agency and self-efficacy in speaking with a bloke on my uni campus who was wearing an ICPC shirt and he told me to email and talk with Mr. Arup Guha. So I did. Then I ended up getting added to an email list where the Codeforces user awu (real name Andy Wu) emailed him and he forwarded to the list with the comment that there is prize money.
+
+So I joined the Discord and met Sebastian through the team formation channel.
+
+I did not do too much work but was paying attention to a lot of the codes and pushes.
+
+After reviewing the Pantheon open sourced repository, I can say for sure they had some good ideas and one of them was to include more AIs in their mixture of assessments as to whether or not a proposed strategy made more sense (logically on top of testing). But also one of the big points in Battlecode is that map generation itself is a major testing task.
+
+The trip to England was a blast and included many high points. I have taken notes in my diary and might share more in a future web log post or something.
+
+-
+
